@@ -1,5 +1,5 @@
 {
-  "name": "gwadmin-cloudflare",
+  "name": "app",
   "private": true,
   "version": "0.0.0",
   "type": "module",
